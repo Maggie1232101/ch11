@@ -15,8 +15,9 @@ public class Elevator {
 
     public boolean goTo(int floor) {
         if (floor <= top && floor >= 1 && floor != level) {
-            level = floor;
+            
             floorsTravelled += Math.abs(level - floor);
+            level = floor;
             return true;
         } else {
             return false;
