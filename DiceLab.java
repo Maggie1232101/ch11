@@ -23,7 +23,7 @@ public class DiceLab{
 		for(int i = 0; i<5; i++){
 			dice[i] = new Die(6);
 		}
-		boolean yahtzee = false;
+		
 		int rolls = 0;
 		int same = -1;
 		while(same != 4){
