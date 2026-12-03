@@ -19,19 +19,23 @@ public class VendingMachine{
 			credit += a;
 			return true;
 		}else{
+			
 			return false;
 		}
 	}
 	public int purchase(){
+		
 		if(credit<price || left==0){
 			return -1;
 		}
 		else{
 			credit -= price;
+			int res = credit;
 			left--;
 			sold++;
+			credit = 0;
 			totalSold++;
-			return credit;
+			return res;
 		}
 	}
 	public int cancel(){
